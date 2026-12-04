@@ -28,8 +28,7 @@
 ```
 
 <p align="center">
-  <a href="https://www.interviewpack.site" target="_blank"><img src="./badges/interview.svg" alt="interviewpack.site" /></a>
-  <a href="https://www.shivamport.online" target="_blank"><img src="./badges/portfolio.svg" alt="shivamport.online" /></a>
+<a href="https://interviewpack.site" target="_blank"><img src="./badges/interview.svg" alt="interviewpack.site" /></a>  <a href="https://www.shivamport.online" target="_blank"><img src="./badges/portfolio.svg" alt="shivamport.online" /></a>
   <a href="https://medium.com/@sm2275470" target="_blank"><img src="./badges/medium.svg" alt="Medium" /></a>
   <a href="https://www.linkedin.com/in/shivam-mishra-a6302429b/" target="_blank"><img src="./badges/linkedin.svg" alt="LinkedIn" /></a>
   <a href="https://x.com/cheaf25master" target="_blank"><img src="./badges/x.svg" alt="@cheaf25master" /></a>
