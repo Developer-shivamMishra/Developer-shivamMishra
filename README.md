@@ -27,11 +27,23 @@
 > status :: always building .......... [ LIVE ]
 ```
 
-<p>
-  <a href="https://www.shivamport.online"><img src="https://img.shields.io/badge/shivamport.online-22D3EE?style=flat-square&logo=vercel&logoColor=black" /></a>
-  <a href="https://medium.com/@sm2275470"><img src="https://img.shields.io/badge/Medium-000000?style=flat-square&logo=medium&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/shivam-mishra-a6302429b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
-  <a href="https://x.com/cheaf25master"><img src="https://img.shields.io/badge/@cheaf25master-000000?style=flat-square&logo=x&logoColor=white" /></a>
+<p align="center">
+  <a href="https://www.interview.site" target="_blank">
+    <img src="https://img.shields.io/badge/Live-interview.site-0891B2?style=for-the-badge&logo=vercel&logoColor=22D3EE&labelColor=0F172A" alt="interview.site" />
+  </a>
+  <a href="https://www.shivamport.online" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-shivamport.online-0891B2?style=for-the-badge&logo=vercel&logoColor=22D3EE&labelColor=0F172A" alt="Portfolio" />
+  </a>
+  <br />
+  <a href="https://medium.com/@sm2275470" target="_blank">
+    <img src="https://img.shields.io/badge/Blog-Medium-1F2937?style=for-the-badge&logo=medium&logoColor=white&labelColor=0F172A" alt="Medium" />
+  </a>
+  <a href="https://www.linkedin.com/in/shivam-mishra-a6302429b/" target="_blank">
+    <img src="https://img.shields.io/badge/Connect-LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZmZmZiIgZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMwLS45My0uNzUtMS42OS0xLjY4LTEuNjlhMS42OSAxLjY5IDAgMCAwLTEuNjkgMS42OWMwIC45My43NiAxLjY4IDEuNjkgMS42OG0xLjM5IDkuOTR2LTguMzdINS41djguMzdoMi43N3oiLz48L3N2Zz4=&labelColor=0F172A" alt="LinkedIn" />
+  </a>
+  <a href="https://x.com/cheaf25master" target="_blank">
+    <img src="https://img.shields.io/badge/Follow-@cheaf25master-1F2937?style=for-the-badge&logo=x&logoColor=white&labelColor=0F172A" alt="X" />
+  </a>
 </p>
 
 ## About
