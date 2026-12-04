@@ -28,19 +28,15 @@
 ```
 
 <p align="center">
-  <a href="https://www.interview.site" target="_blank">
-    <img src="https://img.shields.io/badge/interview.site-18181B?style=for-the-badge&logo=vercel&logoColor=22D3EE" alt="interview.site" />
-  </a>
-  <a href="https://www.shivamport.online" target="_blank">
-    <img src="https://img.shields.io/badge/shivamport.online-18181B?style=for-the-badge&logo=vercel&logoColor=22D3EE" alt="Portfolio" />
-  </a>
-  <a href="https://medium.com/@sm2275470" target="_blank">
-    <img src="https://img.shields.io/badge/Medium-18181B?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" />
-  </a>
-  <a href="https://www.linkedin.com/in/shivam-mishra-a6302429b/" target="_blank">
-  </a>
-  <a href="https://x.com/cheaf25master" target="_blank">
-  </a>
+  <a href="https://www.interview.site" target="_blank"><strong>interview.site</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://www.shivamport.online" target="_blank"><strong>Portfolio</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://medium.com/@sm2275470" target="_blank"><strong>Medium</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/shivam-mishra-a6302429b/" target="_blank"><strong>LinkedIn</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://x.com/cheaf25master" target="_blank"><strong>X (@cheaf25master)</strong></a>
 </p>
 
 ## About
