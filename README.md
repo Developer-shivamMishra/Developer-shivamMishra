@@ -28,7 +28,7 @@
 ```
 
 <p align="center">
-  <a href="https://www.interview.site" target="_blank"><strong>interview.site</strong></a>
+  <a href="https://www.interviewpack.site" target="_blank"><strong>interviewpack.site</strong></a>
   &nbsp;·&nbsp;
   <a href="https://www.shivamport.online" target="_blank"><strong>Portfolio</strong></a>
   &nbsp;·&nbsp;
