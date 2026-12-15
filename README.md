@@ -38,7 +38,7 @@
 ## About
 
 * Full Stack Developer focused on responsive and scalable web applications
-* Building **interview.site**, a resume builder and interview prep platform where students can upload a resume or job description and get interview questions (behavioural and technical), an updated resume, and a downloadable final copy
+* I built [**interviewpack.site**](https://interviewpack.site), a resume builder and interview prep platform where students can upload a resume or job description and get interview questions (behavioural and technical), an updated resume, and a downloadable final copy
 * Practicing Data Structures & Algorithms with C++
 * Exploring AI-powered applications, automation, and developer tooling
 * Tech creator sharing programming, AI, and software engineering content
