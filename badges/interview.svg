@@ -17,22 +17,31 @@
   <defs>
     <clipPath id="clip"><rect x="0.75" y="0.75" width="196.5" height="36.5" rx="9.5"/></clipPath>
     <linearGradient id="bg" x1="0" y1="0" x2="0" y2="38" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#131B29"/>
-      <stop offset="100%" stop-color="#0D1117"/>
+      <stop offset="0%" stop-color="#101113"/>
+      <stop offset="100%" stop-color="#090A0C"/>
     </linearGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="198" y2="38" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#22D3EE"/>
-      <stop offset="50%" stop-color="#0EA5E9" stop-opacity="0.4"/>
-      <stop offset="100%" stop-color="#22D3EE"/>
+      <stop offset="0%" stop-color="#E4E5E9"/>
+      <stop offset="50%" stop-color="#95979F" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#E4E5E9"/>
     </linearGradient>
     <radialGradient id="ambient" cx="24" cy="19" r="36" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#22D3EE"/>
-      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#505159"/>
+      <stop offset="100%" stop-color="#505159" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="shimmer" x1="0" y1="0" x2="48" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
       <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.16"/>
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="chrome" x1="0" y1="0" x2="0.75" y2="1">
+      <stop stop-color="#74757B"/>
+      <stop offset="0.20" stop-color="#FFFFFF"/>
+      <stop offset="0.32" stop-color="#A4A5AB"/>
+      <stop offset="0.60" stop-color="#F9F9FB"/>
+      <stop offset="0.81" stop-color="#C2C3C9"/>
+      <stop offset="0.94" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#777880"/>
     </linearGradient>
   </defs>
   <g clip-path="url(#clip)">
@@ -40,14 +49,16 @@
     <circle class="glow" cx="24" cy="19" r="36" fill="url(#ambient)"/>
     <g class="sheen"><rect x="0" y="-10" width="48" height="58" transform="skewX(-22)" fill="url(#shimmer)"/></g>
   </g>
-  <rect x="0.75" y="0.75" width="196.5" height="36.5" rx="9.5" stroke="#243041" stroke-width="1"/>
+  <rect x="0.75" y="0.75" width="196.5" height="36.5" rx="9.5" stroke="#37383D" stroke-width="1"/>
   <rect class="border-anim" x="0.75" y="0.75" width="196.5" height="36.5" rx="9.5" stroke="url(#accent)" stroke-width="1.15"/>
-  <g stroke="#22D3EE" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
-    <circle cx="23" cy="19" r="7"/>
-    <ellipse cx="23" cy="19" rx="3.2" ry="7"/>
-    <line x1="16.2" y1="19" x2="29.8" y2="19"/>
+  <g transform="translate(11 7)">
+    <rect width="24" height="24" rx="6" fill="#030305"/>
+    <rect x="3" y="3" width="15" height="15" rx="4" stroke="url(#chrome)" stroke-width="1.5"/>
+    <rect x="5.5" y="5.5" width="16" height="16" rx="4.5" fill="url(#chrome)" stroke="#08080A" stroke-width=".6"/>
+    <path d="M9.3 9.4v8.2M12.8 17.6V9.4h2.4a2.9 2.9 0 0 1 0 5.8h-2.4" stroke="#050507" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="17.4" cy="17.6" r="1.2" fill="#050507"/>
   </g>
-  <text x="40" y="23.5" fill="#F1F5F9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="0.15">interviewpack.site</text>
-  <circle class="ping" cx="179" cy="19" r="3.2" fill="#22D3EE"/>
-  <circle cx="179" cy="19" r="3" fill="#22D3EE"/>
+  <text x="40" y="23.5" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="0.15">interview<tspan fill="#A5A6AD">pack.site</tspan></text>
+  <circle class="ping" cx="179" cy="19" r="3.2" fill="#E4E5E9"/>
+  <circle cx="179" cy="19" r="3" fill="#E4E5E9"/>
 </svg>
